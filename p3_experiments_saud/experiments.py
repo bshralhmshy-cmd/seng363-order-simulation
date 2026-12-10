@@ -4,7 +4,8 @@ Runs the P2 verification and the P3 experiments, then writes tables and figures 
     python experiments.py              # 30 replications x 60 min for every c and variant
     python experiments.py --reps 20    # minimum required by the brief
 
-Section owner: Saud Alshdayyid (202304096) - P3 experiments, graphs and results analysis.
+Author: Saud Alshdayyid (202304096)
+Part:   P3 - experiments, graphs and results analysis.
 AI assistance (Claude) was used to draft this code, as permitted by the instructor.
 """
 import argparse
