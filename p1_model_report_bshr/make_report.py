@@ -1,6 +1,7 @@
 """Builds report/SENG363_Group_Report.docx from the files in results/. Run experiments.py first.
 
-Section owner: Bshr Alshammari (202304088) - P1 conceptual model, report and coordination.
+Author: Bshr Alshammari (202304088)
+Part:   P1 - conceptual model, report and coordination.
 AI assistance (Claude) was used to draft this code, as permitted by the instructor.
 """
 import os
