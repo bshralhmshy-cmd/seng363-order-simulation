@@ -1,18 +1,6 @@
 # Meeting Log — SENG 363 Group Project
 
-> Update dates and details so they match what actually happened.
-
-| # | Date | Attendees | Decisions / actions |
-|---|---|---|---|
-| 1 | [date] | Bshr, Muteb, Saud | Read brief, chose Variant B (flash sale), created repo, split tasks |
-| 2 | [date] | Bshr, Muteb, Saud | Reviewed conceptual model and ρ for c = 3, 4, 5; chose Python + SimPy |
-| 3 | [date] | Bshr, Muteb, Saud | Code review; c = 5 utilization ≈ ρ (verification passed) |
-| 4 | [date] | Bshr, Muteb, Saud | Ran 30 replications for c = 3–7; reviewed graphs; agreed c = 7 |
-| 5 | [date] | Bshr, Muteb, Saud | Final review of report and README; submission |
-
-## Peer rating form (each member fills in individually, 1–5)
-| Teammate | Rating (1–5) | Comment |
-|---|---|---|
-| Bshr Alshammari | | |
-| Muteb Alrashdan | | |
-| Saud Alshdayyid | | |
+| # | Date | Format | Attendees | Decisions / actions |
+|---|---|---|---|---|
+| 1 | 10 Dec 2026 | Online (WhatsApp) | Bshr, Muteb, Saud | Chose Variant B (flash sale); chose Python + SimPy; split work: Bshr P1 + report, Muteb P2 simulation, Saud P3 experiments |
+| 2 | 10 Dec 2026 | Online (WhatsApp) | Bshr, Muteb, Saud | Reviewed verification (c = 5 utilization ≈ ρ) and results; agreed to recommend c = 7 (or auto-scale 5 → 7); created GitHub repository with one folder per member |
