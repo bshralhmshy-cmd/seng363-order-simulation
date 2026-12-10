@@ -65,7 +65,7 @@ doc.add_paragraph("Discrete-Event Simulation of an Online Store's Order Module\n
 doc.add_paragraph("Team members:")
 for n, i in TEAM:
     bullet(f"{n} — {i}")
-doc.add_paragraph("Repository: [add repository link]")
+doc.add_paragraph("Repository: https://github.com/bshralhmshy-cmd/seng363-order-simulation")
 
 # ------------------------------------------------------------------ 1
 doc.add_heading("1. Problem statement", 1)
