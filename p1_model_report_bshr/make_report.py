@@ -208,13 +208,11 @@ roles = pd.DataFrame([
 ], columns=["Member", "Main responsibility"])
 table(roles, list(roles.columns), list(roles.columns))
 doc.add_heading("Meeting log", 2)
-doc.add_paragraph("[Update the dates and details to match your actual meetings.]").runs[0].italic = True
 log = pd.DataFrame([
-    ["Meeting 1 — [date]", "All", "Read brief, chose Variant B, set up repository, split tasks."],
-    ["Meeting 2 — [date]", "All", "Reviewed conceptual model and ρ values; agreed on Python + SimPy."],
-    ["Meeting 3 — [date]", "All", "Reviewed code; verification matched ρ for c = 5; fixed utilization counting."],
-    ["Meeting 4 — [date]", "All", "Ran 30 replications for c = 3–7; reviewed graphs; agreed on c = 7 recommendation."],
-    ["Meeting 5 — [date]", "All", "Final review of report and README; submitted."],
+    ["1 — 10 Dec 2026 (online, WhatsApp)", "All", "Chose Variant B and Python + SimPy; split work: Bshr P1 + report, "
+     "Muteb P2 simulation, Saud P3 experiments."],
+    ["2 — 10 Dec 2026 (online, WhatsApp)", "All", "Reviewed verification (c = 5 utilization ≈ ρ) and results; agreed to "
+     "recommend c = 7 (or auto-scale 5 → 7); created the GitHub repository with one folder per member."],
 ], columns=["Meeting", "Attendees", "Decisions / actions"])
 table(log, list(log.columns), list(log.columns))
 
