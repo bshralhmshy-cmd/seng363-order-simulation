@@ -10,7 +10,8 @@ Variants (choose with --variant):
 
 Time unit: minutes.
 
-Section owner: Muteb Alrashdan (202304115) - P2 DES implementation and verification.
+Author: Muteb Alrashdan (202304115)
+Part:   P2 - DES implementation and verification.
 AI assistance (Claude) was used to draft this code, as permitted by the instructor.
 """
 import argparse
